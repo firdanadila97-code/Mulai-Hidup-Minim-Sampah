@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Palet warna utama Green Living ID */
+  --color-leaf: #2F6B3F;
+  --color-leaf-dark: #235230;
+  --color-sage: #A8D5A2;
+  --color-cream: #F7F3E8;
+  --color-cream-deep: #EFE9DA;
+  --color-paper: #FFFDF8;
+  --color-soil: #8B6B4A;
+  --color-soil-dark: #634B32;
+  --color-terracotta: #C86428;
+  --color-terracotta-dark: #AD521C;
+  --color-ink: #1F2D22;
+  --color-ink-muted: #4C5B4F;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 4.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    html {
+      scroll-padding-top: 1.5rem;
+    }
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Aksesibilitas focus ring untuk navigasi keyboard */
+  :focus-visible {
+    outline: 2px solid #2F6B3F;
+    outline-offset: 2px;
+  }
+}
+
+/* Custom range slider lembut untuk Kalkulator Sampah */
+input[type="range"].eco-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  background: #E2DAC8;
+}
+
+input[type="range"].eco-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #2F6B3F;
+  border: 3px solid #FFFDF8;
+  box-shadow: 0 2px 6px rgba(31, 45, 34, 0.25);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].eco-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].eco-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #2F6B3F;
+  border: 3px solid #FFFDF8;
+  box-shadow: 0 2px 6px rgba(31, 45, 34, 0.25);
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

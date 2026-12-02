@@ -1,0 +1,6 @@
+{
+  "name": "Green Living ID — Minim Sampah, Maksimal Manfaat",
+  "description": "Kampanye gaya hidup minim sampah (zero waste), edukasi keberlanjutan, ide upcycling barang bekas, dan toko produk ramah lingkungan oleh Green Living ID (@greenliving.id).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
